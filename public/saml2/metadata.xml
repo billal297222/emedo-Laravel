@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EntityDescriptor entityID="https://emedo.softvencefsd.xyz/saml2/metadata"
+                  xmlns="urn:oasis:names:tc:SAML:2.0:metadata">
+    <SPSSODescriptor AuthnRequestsSigned="false"
+                     WantAssertionsSigned="true"
+                     protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+
+        <!-- Assertion Consumer Service (ACS) -->
+        <AssertionConsumerService index="1"
+                                  isDefault="true"
+                                  Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+                                  Location="https://emedo.softvencefsd.xyz/saml2/acs"/>
+
+        <!-- Single Logout Service (SLO) -->
+        <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"
+                             Location="https://emedo.softvencefsd.xyz/saml2/logout"/>
+
+        <!-- NameID Format -->
+        <NameIDFormat>urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress</NameIDFormat>
+
+    </SPSSODescriptor>
+</EntityDescriptor>
