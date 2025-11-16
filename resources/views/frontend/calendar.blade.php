@@ -105,8 +105,7 @@
             </tbody>
         </table>
     </div>
-    <a href="{{ route('pdf-list') }}" class="btn btn-secondary mt-4" style="font-weight:600; border-radius:10px;">Back to
-        PDFs</a>
+    <a href="{{ route('pdf-list') }}" class="btn btn-secondary mt-4" style="font-weight:600; border-radius:10px;">Back </a>
 @endsection
 
 @push('styles')
